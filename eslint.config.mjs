@@ -32,9 +32,9 @@ const eslintConfig = [
       'no-debugger': 'warn',
       'no-undef': 'warn',
       // 🔹 کمی آزادی در فرمت‌بندی
-      'semi': ['warn', 'always'],
-      'quotes': ['warn', 'single'],
-      'indent': ['warn', 2],
+      semi: ['warn', 'always'],
+      quotes: ['warn', 'single'],
+      indent: ['warn', 2],
     },
   },
 ];
